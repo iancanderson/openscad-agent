@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="54mm" height="63mm"
+     viewBox="0 0 54 63">
+  <rect x="14.350" y="8.000" width="1.300" height="40.000" rx="0.650" fill="black"/>
+  <rect x="20.350" y="8.000" width="1.300" height="40.000" rx="0.650" fill="black"/>
+  <rect x="26.350" y="8.000" width="1.300" height="40.000" rx="0.650" fill="black"/>
+  <rect x="32.350" y="8.000" width="1.300" height="40.000" rx="0.650" fill="black"/>
+  <rect x="38.350" y="8.000" width="1.300" height="40.000" rx="0.650" fill="black"/>
+  <rect x="15.000" y="7.350" width="24.000" height="1.300" rx="0.650" fill="black"/>
+  <rect x="15.000" y="13.064" width="24.000" height="1.300" rx="0.650" fill="black"/>
+  <rect x="15.000" y="18.779" width="24.000" height="1.300" rx="0.650" fill="black"/>
+  <rect x="15.000" y="24.493" width="24.000" height="1.300" rx="0.650" fill="black"/>
+  <rect x="15.000" y="30.207" width="24.000" height="1.300" rx="0.650" fill="black"/>
+  <rect x="15.000" y="35.921" width="24.000" height="1.300" rx="0.650" fill="black"/>
+  <rect x="15.000" y="41.636" width="24.000" height="1.300" rx="0.650" fill="black"/>
+  <rect x="15.000" y="47.350" width="24.000" height="1.300" rx="0.650" fill="black"/>
+  <path d="M 23.250,4.000 A 3.750,3.750 0 1,0 30.750,4.000 A 3.750,3.750 0 1,0 23.250,4.000 Z M 24.750,4.000 A 2.250,2.250 0 1,1 29.250,4.000 A 2.250,2.250 0 1,1 24.750,4.000 Z" fill="black" fill-rule="evenodd"/>
+  <rect x="26.300" y="7.750" width="1.400" height="0.250" rx="0.700" fill="black"/>
+</svg>

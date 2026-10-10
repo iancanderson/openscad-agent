@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="30mm" height="62mm"
+     viewBox="0 0 30 62">
+  <line x1="3.00" y1="10.00" x2="3.00" y2="50.00" stroke="black" stroke-width="1.30" stroke-linecap="round"/>
+  <line x1="9.00" y1="10.00" x2="9.00" y2="50.00" stroke="black" stroke-width="1.30" stroke-linecap="round"/>
+  <line x1="15.00" y1="10.00" x2="15.00" y2="50.00" stroke="black" stroke-width="1.30" stroke-linecap="round"/>
+  <line x1="21.00" y1="10.00" x2="21.00" y2="50.00" stroke="black" stroke-width="1.30" stroke-linecap="round"/>
+  <line x1="27.00" y1="10.00" x2="27.00" y2="50.00" stroke="black" stroke-width="1.30" stroke-linecap="round"/>
+  <line x1="3.00" y1="10.00" x2="27.00" y2="10.00" stroke="black" stroke-width="1.30" stroke-linecap="round"/>
+  <line x1="3.00" y1="15.71" x2="27.00" y2="15.71" stroke="black" stroke-width="1.30" stroke-linecap="round"/>
+  <line x1="3.00" y1="21.43" x2="27.00" y2="21.43" stroke="black" stroke-width="1.30" stroke-linecap="round"/>
+  <line x1="3.00" y1="27.14" x2="27.00" y2="27.14" stroke="black" stroke-width="1.30" stroke-linecap="round"/>
+  <line x1="3.00" y1="32.86" x2="27.00" y2="32.86" stroke="black" stroke-width="1.30" stroke-linecap="round"/>
+  <line x1="3.00" y1="38.57" x2="27.00" y2="38.57" stroke="black" stroke-width="1.30" stroke-linecap="round"/>
+  <line x1="3.00" y1="44.29" x2="27.00" y2="44.29" stroke="black" stroke-width="1.30" stroke-linecap="round"/>
+  <line x1="3.00" y1="50.00" x2="27.00" y2="50.00" stroke="black" stroke-width="1.30" stroke-linecap="round"/>
+</svg>
