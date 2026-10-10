@@ -1,0 +1,11 @@
+# Generated meshes: STLs are exported from the .scad / Blender .py sources and
+# total ~95MB across iterations (some near 6MB). Regenerate with /export-stl.
+# The three already-tracked v6-v8 STLs stay tracked.
+*.stl
+
+# Blender auto-backups
+*.blend1
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
