@@ -51,6 +51,33 @@ The agent will:
                             Ready for slicer
 ```
 
+### Optional drawing check after `/export-stl`
+
+A manifold STL can still have a misplaced hole. Try this small example
+with `/export-stl` and review the export warnings as usual.
+
+```scad
+// plate_001.scad, in millimeters
+right_x = 20;
+difference() {
+    translate([-30, -20, 0]) cube([60, 40, 6]);
+    for (x = [-20, right_x])
+        translate([x, 0, -1]) cylinder(d = 5, h = 8, $fn = 64);
+}
+```
+
+In a terminal with [uv](https://docs.astral.sh/uv/), generate a sample
+drawing in a fresh directory and compare the exported file with it.
+
+```sh
+uvx --from mesh-repair-mcp==0.3.0 mesh-repair cad-demo --out plate-check
+uvx --from mesh-repair-mcp==0.3.0 mesh-repair check plate_001.stl --contract plate-check/plate.json --json
+```
+
+Set `right_x = 20.5;` in `plate_002.scad` and check the new STL against
+the same drawing. Expect `failed` at 40.5 mm spacing. Correct the hole in
+the next revision. Check slicer settings separately.
+
 ## File Structure
 
 ```
